@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Hub | Showcase</title>
+    <meta name="description" content="A premium portfolio hub to showcase multiple high-end websites." />
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar glass fade-in">
+        <div class="sidebar-header">
+          <div class="logo">Portfolio.Hub</div>
+        </div>
+        
+        <ul class="project-list" id="project-list">
+          <!-- Projects will be injected by main.js -->
+        </ul>
+
+        <div style="margin-top: auto; padding-top: 20px; border-top: 1px solid var(--glass-border);">
+          <p style="font-size: 0.7rem; color: var(--text-gray);">© 2024 Portfolio Hub</p>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <iframe id="project-iframe" src="" title="Project Preview"></iframe>
+        
+        <div class="controls">
+          <div class="control-btn glass" title="Refresh">↻</div>
+          <div class="control-btn glass" title="New Tab">↗</div>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
