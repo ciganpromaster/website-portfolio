@@ -15,10 +15,11 @@
         <div class="container">
             <div class="logo">AETHER</div>
             <ul class="links">
-                <li><a href="#collections">Collections</a></li>
-                <li><a href="#boutique">Boutique</a></li>
-                <li><a href="#philosophy">Philosophy</a></li>
-                <li><a href="#inquiry">Inquire</a></li>
+                <li><a href="#collections" data-i18n="nav_collections">Collections</a></li>
+                <li><a href="#boutique" data-i18n="nav_boutique">Boutique</a></li>
+                <li><a href="#philosophy" data-i18n="nav_philosophy">Philosophy</a></li>
+                <li><a href="#inquiry" data-i18n="nav_inquiry">Inquire</a></li>
+                <li><button id="lang-switch" class="lang-btn">SK</button></li>
             </ul>
         </div>
     </nav>
@@ -27,9 +28,9 @@
         <div class="hero-bg" style="background-image: url('assets/hero.png');"></div>
         <div class="container">
             <div class="hero-content">
-                <h1>Timeless <br> <span>Elegance</span></h1>
-                <p>The essence of minimalist craftsmanship. Designed for the modern visionary.</p>
-                <a href="#collections" class="btn" style="text-decoration: none; display: inline-block;">Discover Collection</a>
+                <h1 data-i18n="hero_title">Timeless <br> <span>Elegance</span></h1>
+                <p data-i18n="hero_desc">The essence of minimalist craftsmanship. Designed for the modern visionary.</p>
+                <a href="#collections" class="btn" style="text-decoration: none; display: inline-block;" data-i18n="hero_btn">Discover Collection</a>
             </div>
         </div>
     </header>
@@ -37,30 +38,30 @@
     <section id="collections" class="collections">
         <div class="container">
             <div class="header">
-                <h2>The New Collection</h2>
-                <p>Curated pieces that define the season with subtle sophistication.</p>
+                <h2 data-i18n="coll_title">The New Collection</h2>
+                <p data-i18n="coll_desc">Curated pieces that define the season with subtle sophistication.</p>
             </div>
             <div class="grid">
                 <div class="card">
                     <div class="img-placeholder">
                         <img src="assets/project1.png" alt="Silk Essence" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
-                    <h3>Silk Essence</h3>
-                    <p>$450</p>
+                    <h3 data-i18n="coll1_name">Silk Essence</h3>
+                    <p data-i18n="coll1_price">$450</p>
                 </div>
                 <div class="card">
                     <div class="img-placeholder">
                         <img src="assets/project2.png" alt="Minimalist Blazer" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
-                    <h3>Minimalist Blazer</h3>
-                    <p>$890</p>
+                    <h3 data-i18n="coll2_name">Minimalist Blazer</h3>
+                    <p data-i18n="coll2_price">$890</p>
                 </div>
                 <div class="card">
                     <div class="img-placeholder">
                         <img src="assets/project3.png" alt="The Visionary Coat" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
-                    <h3>The Visionary Coat</h3>
-                    <p>$1,200</p>
+                    <h3 data-i18n="coll3_name">The Visionary Coat</h3>
+                    <p data-i18n="coll3_price">$1,200</p>
                 </div>
             </div>
         </div>
@@ -69,27 +70,27 @@
     <section id="boutique" class="boutique">
         <div class="container">
             <div class="header">
-                <h2>Our Boutique</h2>
-                <p>Visit our flagship locations for a personalized sensory experience.</p>
+                <h2 data-i18n="btq_title">Our Boutique</h2>
+                <p data-i18n="btq_desc">Visit our flagship locations for a personalized sensory experience.</p>
             </div>
             <div class="grid">
                 <div class="card">
                     <div class="img-placeholder">
                         <img src="assets/boutique1.png" alt="Paris Flagship" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
-                    <h3>Paris Flagship</h3>
+                    <h3 data-i18n="btq1_name">Paris Flagship</h3>
                 </div>
                 <div class="card">
                     <div class="img-placeholder">
                         <img src="assets/boutique2.png" alt="Tokyo Studio" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
-                    <h3>Tokyo Studio</h3>
+                    <h3 data-i18n="btq2_name">Tokyo Studio</h3>
                 </div>
                 <div class="card">
                     <div class="img-placeholder">
                         <img src="assets/boutique3.png" alt="Milan Atelier" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
-                    <h3>Milan Atelier</h3>
+                    <h3 data-i18n="btq3_name">Milan Atelier</h3>
                 </div>
             </div>
         </div>
@@ -98,11 +99,11 @@
     <section id="philosophy" class="philosophy">
         <div class="container">
             <div class="header">
-                <h2>Philosophy</h2>
-                <p>We believe in the beauty of silence and the power of minimalism.</p>
+                <h2 data-i18n="phi_title">Philosophy</h2>
+                <p data-i18n="phi_desc">We believe in the beauty of silence and the power of minimalism.</p>
             </div>
             <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-                <p style="font-size: 1.5rem; font-family: 'Cormorant Garamond', serif; font-style: italic;">"Crafting less, to give more. Every thread is a commitment to the planet and the wearer."</p>
+                <p style="font-size: 1.5rem; font-family: 'Cormorant Garamond', serif; font-style: italic;" data-i18n="phi_quote">"Crafting less, to give more. Every thread is a commitment to the planet and the wearer."</p>
             </div>
         </div>
     </section>
@@ -110,30 +111,30 @@
     <section id="pricing" class="pricing">
         <div class="container">
             <div class="header">
-                <h2>Membership Tiers</h2>
-                <p>Experience the world of Aether with exclusive access and benefits.</p>
+                <h2 data-i18n="prc_title">Membership Tiers</h2>
+                <p data-i18n="prc_desc">Experience the world of Aether with exclusive access and benefits.</p>
             </div>
             <div class="pricing-grid">
                 <div class="price-box">
-                    <h3>Atelier</h3>
-                    <div class="amount">$99<span>/yr</span></div>
+                    <h3 data-i18n="tier1_name">Atelier</h3>
+                    <div class="amount"><span data-i18n="currency">$</span>99<span data-i18n="per_yr">/yr</span></div>
                     <ul>
-                        <li>Early access to drops</li>
-                        <li>Complimentary tailoring</li>
-                        <li>Seasonal lookbook</li>
+                        <li data-i18n="tier1_f1">Early access to drops</li>
+                        <li data-i18n="tier1_f2">Complimentary tailoring</li>
+                        <li data-i18n="tier1_f3">Seasonal lookbook</li>
                     </ul>
-                    <button class="btn-dark">Join Atelier</button>
+                    <button class="btn-dark" data-i18n="tier1_btn">Join Atelier</button>
                 </div>
                 <div class="price-box featured">
-                    <h3>Couture</h3>
-                    <div class="amount">$499<span>/yr</span></div>
+                    <h3 data-i18n="tier2_name">Couture</h3>
+                    <div class="amount"><span data-i18n="currency">$</span>499<span data-i18n="per_yr">/yr</span></div>
                     <ul>
-                        <li>Bespoke design sessions</li>
-                        <li>Priority global shipping</li>
-                        <li>Private showroom access</li>
-                        <li>VIP event invitations</li>
+                        <li data-i18n="tier2_f1">Bespoke design sessions</li>
+                        <li data-i18n="tier2_f2">Priority global shipping</li>
+                        <li data-i18n="tier2_f3">Private showroom access</li>
+                        <li data-i18n="tier2_f4">VIP event invitations</li>
                     </ul>
-                    <button class="btn-dark">Join Couture</button>
+                    <button class="btn-dark" data-i18n="tier2_btn">Join Couture</button>
                 </div>
             </div>
         </div>
@@ -142,15 +143,15 @@
     <section id="inquiry" class="inquiry">
         <div class="container">
             <div class="header">
-                <h2>Inquire</h2>
-                <p>Connect with our consultants for bespoke services and private viewings.</p>
+                <h2 data-i18n="inq_title">Inquire</h2>
+                <p data-i18n="inq_desc">Connect with our consultants for bespoke services and private viewings.</p>
             </div>
             <div class="inquiry-form-wrapper">
                 <form class="inquiry-form">
-                    <input type="text" placeholder="Full Name" required>
-                    <input type="email" placeholder="Email Address" required>
-                    <textarea placeholder="Your Inquiry" rows="4" required></textarea>
-                    <button type="submit" class="btn">Send Inquiry</button>
+                    <input type="text" placeholder="Full Name" required data-i18n-placeholder="inq_name">
+                    <input type="email" placeholder="Email Address" required data-i18n-placeholder="inq_email">
+                    <textarea placeholder="Your Inquiry" rows="4" required data-i18n-placeholder="inq_msg"></textarea>
+                    <button type="submit" class="btn" data-i18n="inq_btn">Send Inquiry</button>
                 </form>
             </div>
         </div>
@@ -161,21 +162,21 @@
             <div class="footer-grid">
                 <div class="col">
                     <div class="logo">AETHER</div>
-                    <p>Elegance in every thread.</p>
+                    <p data-i18n="footer_slogan">Elegance in every thread.</p>
                 </div>
                 <div class="col">
-                    <h4>Explore</h4>
+                    <h4 data-i18n="footer_col1_title">Explore</h4>
                     <ul>
-                        <li><a href="#">Men</a></li>
-                        <li><a href="#">Women</a></li>
-                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#" data-i18n="footer_col1_l1">Men</a></li>
+                        <li><a href="#" data-i18n="footer_col1_l2">Women</a></li>
+                        <li><a href="#" data-i18n="footer_col1_l3">Accessories</a></li>
                     </ul>
                 </div>
                 <div class="col">
-                    <h4>Legal</h4>
+                    <h4 data-i18n="footer_col2_title">Legal</h4>
                     <ul>
-                        <li><a href="#">Privacy</a></li>
-                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#" data-i18n="footer_col2_l1">Privacy</a></li>
+                        <li><a href="#" data-i18n="footer_col2_l2">Shipping</a></li>
                     </ul>
                 </div>
             </div>

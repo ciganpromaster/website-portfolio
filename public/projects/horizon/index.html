@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="seo_title">Horizon Architecture | Redefining Spaces & Sustainable Design</title>
+    <meta name="description" content="Horizon Architecture creates iconic structures that harmonize with nature. Discover our portfolio of sustainable and minimalist architectural excellence." data-i18n-meta="seo_desc">
+    
+    <!-- SEO OpenGraph -->
+    <meta property="og:title" content="Horizon Architecture">
+    <meta property="og:description" content="Redefining spaces through sustainable and minimalist architectural excellence.">
+    <meta property="og:image" content="assets/hero.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="logo">HORIZON</div>
+            <ul class="nav-links">
+                <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+                <li><a href="#philosophy" data-i18n="nav_philosophy">Philosophy</a></li>
+                <li><a href="#studio" data-i18n="nav_studio">Studio</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Inquire</a></li>
+                <li><button id="lang-switch" class="lang-btn">SK</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <span class="eyebrow" data-i18n="hero_eyebrow">Established 1995</span>
+                    <h1 data-i18n="hero_title">Where Structure <br> Meets <span>Soul.</span></h1>
+                    <p data-i18n="hero_desc">Designing timeless environments that inspire human connection and respect the natural world.</p>
+                    <a href="#projects" class="btn-minimal" data-i18n="hero_btn">View Collection</a>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/hero.png" alt="Modern Minimalist Villa">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="philosophy" class="philosophy">
+        <div class="container">
+            <div class="split-layout">
+                <div class="philosophy-title">
+                    <h2 data-i18n="phi_title">Our <br> Philosophy</h2>
+                </div>
+                <div class="philosophy-content">
+                    <p class="lead" data-i18n="phi_lead">Architecture is the quiet backdrop to the lives we lead. We strive for simplicity, clarity, and enduring quality.</p>
+                    <p data-i18n="phi_text">Every project is a dialogue between the site, the light, and the inhabitant. We reject trends in favor of timeless forms and sustainable materials that age with grace.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="proj_title">Selected Works</h2>
+            </div>
+            <div class="project-showcase">
+                <div class="project-item">
+                    <div class="img-reveal">
+                        <img src="assets/hero.png" alt="The Glass House">
+                    </div>
+                    <div class="project-meta">
+                        <h3 data-i18n="proj1_name">The Glass Residence</h3>
+                        <p data-i18n="proj1_loc">Switzerland / 2023</p>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div class="img-reveal">
+                        <img src="assets/studio.png" alt="Monolith Studio">
+                    </div>
+                    <div class="project-meta">
+                        <h3 data-i18n="proj2_name">Monolith Creative Studio</h3>
+                        <p data-i18n="proj2_loc">Berlin / 2022</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="studio" class="studio">
+        <div class="container">
+            <div class="studio-grid">
+                <div class="studio-img">
+                    <img src="assets/studio.png" alt="Horizon Studio Workspace">
+                </div>
+                <div class="studio-content">
+                    <h2 data-i18n="studio_title">The Studio</h2>
+                    <p data-i18n="studio_desc">Based in Zurich, our multidisciplinary team combines technical precision with artistic vision. We manage every phase from concept to completion.</p>
+                    <div class="capabilities">
+                        <div class="cap-item" data-i18n="cap1">Residential</div>
+                        <div class="cap-item" data-i18n="cap2">Urban Planning</div>
+                        <div class="cap-item" data-i18n="cap3">Interior Design</div>
+                        <div class="cap-item" data-i18n="cap4">Restoration</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="inquiry-box">
+                <h2 data-i18n="cont_title">Start a Dialogue</h2>
+                <p data-i18n="cont_desc">We are currently accepting inquiries for 2025 projects.</p>
+                <form id="horizon-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Name" required data-i18n-placeholder="cont_name">
+                        <input type="email" placeholder="Email" required data-i18n-placeholder="cont_email">
+                    </div>
+                    <textarea placeholder="Tell us about your project" rows="5" required data-i18n-placeholder="cont_msg"></textarea>
+                    <button type="submit" class="btn-minimal" data-i18n="cont_btn">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-wrap">
+                <div class="logo">HORIZON</div>
+                <p data-i18n="footer_copy">© 2024 Horizon Architecture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

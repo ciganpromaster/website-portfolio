@@ -22,11 +22,12 @@
         <div class="container">
             <div class="logo">Lumina<span>.</span></div>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#work">Work</a></li>
-                <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#contact" class="btn-primary" style="text-decoration: none;">Contact Us</a></li>
+                <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                <li><a href="#work" data-i18n="nav_work">Work</a></li>
+                <li><a href="#pricing" data-i18n="nav_pricing">Pricing</a></li>
+                <li><a href="#contact" class="btn-primary" style="text-decoration: none;" data-i18n="nav_contact">Contact Us</a></li>
+                <li><button id="lang-switch" class="lang-btn">SK</button></li>
             </ul>
         </div>
     </nav>
@@ -34,19 +35,19 @@
     <header id="home" class="hero">
         <div class="container">
             <div class="hero-content">
-                <span class="badge">Innovation at Scale</span>
-                <h1>Crafting Digital <span>Experiences</span> That Matter.</h1>
-                <p>We combine strategy, design, and technology to help brands grow in the digital age.</p>
+                <span class="badge" data-i18n="hero_badge">Innovation at Scale</span>
+                <h1 data-i18n="hero_title">Crafting Digital <span>Experiences</span> That Matter.</h1>
+                <p data-i18n="hero_desc">We combine strategy, design, and technology to help brands grow in the digital age.</p>
                 <div class="hero-actions">
-                    <a href="#work" class="btn-primary" style="text-decoration: none;">View Our Work</a>
-                    <a href="#services" class="btn-secondary" style="text-decoration: none;">Learn More</a>
+                    <a href="#work" class="btn-primary" style="text-decoration: none;" data-i18n="hero_btn_work">View Our Work</a>
+                    <a href="#services" class="btn-secondary" style="text-decoration: none;" data-i18n="hero_btn_learn">Learn More</a>
                 </div>
             </div>
             <div class="hero-image">
                 <div class="gradient-sphere"></div>
                 <div class="floating-card glass">
                     <h3>98%</h3>
-                    <p>Client Satisfaction</p>
+                    <p data-i18n="hero_stat">Client Satisfaction</p>
                 </div>
             </div>
         </div>
@@ -55,25 +56,25 @@
     <section id="services" class="services">
         <div class="container">
             <div class="section-header">
-                <span class="sub-title">Expertise</span>
-                <h2>Our Specialized Services</h2>
-                <p>Tailored solutions for modern business challenges.</p>
+                <span class="sub-title" data-i18n="services_subtitle">Expertise</span>
+                <h2 data-i18n="services_title">Our Specialized Services</h2>
+                <p data-i18n="services_desc">Tailored solutions for modern business challenges.</p>
             </div>
             <div class="service-grid">
                 <div class="service-card glass">
                     <div class="icon">✦</div>
-                    <h3>Brand Identity</h3>
-                    <p>We create memorable brand stories that resonate with your audience and build lasting trust.</p>
+                    <h3 data-i18n="service1_title">Brand Identity</h3>
+                    <p data-i18n="service1_desc">We create memorable brand stories that resonate with your audience and build lasting trust.</p>
                 </div>
                 <div class="service-card glass">
                     <div class="icon">◈</div>
-                    <h3>Web Development</h3>
-                    <p>High-performance websites built with the latest technologies for speed, security, and scalability.</p>
+                    <h3 data-i18n="service2_title">Web Development</h3>
+                    <p data-i18n="service2_desc">High-performance websites built with the latest technologies for speed, security, and scalability.</p>
                 </div>
                 <div class="service-card glass">
                     <div class="icon">❖</div>
-                    <h3>Digital Marketing</h3>
-                    <p>Data-driven strategies to amplify your online presence and drive measurable growth.</p>
+                    <h3 data-i18n="service3_title">Digital Marketing</h3>
+                    <p data-i18n="service3_desc">Data-driven strategies to amplify your online presence and drive measurable growth.</p>
                 </div>
             </div>
         </div>
@@ -82,9 +83,9 @@
     <section id="work" class="work">
         <div class="container">
             <div class="section-header">
-                <span class="sub-title">Portfolio</span>
-                <h2>Featured Projects</h2>
-                <p>A glimpse into our creative journey and successful collaborations.</p>
+                <span class="sub-title" data-i18n="work_subtitle">Portfolio</span>
+                <h2 data-i18n="work_title">Featured Projects</h2>
+                <p data-i18n="work_desc">A glimpse into our creative journey and successful collaborations.</p>
             </div>
             <div class="work-grid">
                 <div class="work-card glass">
@@ -92,9 +93,9 @@
                         <img src="assets/project1.png" alt="Aether Fashion Brand Website">
                     </div>
                     <div class="work-info">
-                        <span class="tag">E-Commerce</span>
-                        <h3>Aether Fashion</h3>
-                        <p>A luxury fashion experience with seamless interactions.</p>
+                        <span class="tag" data-i18n="work1_tag">E-Commerce</span>
+                        <h3 data-i18n="work1_title">Aether Fashion</h3>
+                        <p data-i18n="work1_desc">A luxury fashion experience with seamless interactions.</p>
                     </div>
                 </div>
                 <div class="work-card glass">
@@ -102,9 +103,9 @@
                         <img src="assets/project2.png" alt="Nova Analytics Dashboard">
                     </div>
                     <div class="work-info">
-                        <span class="tag">SaaS</span>
-                        <h3>Nova Analytics</h3>
-                        <p>Transforming complex data into beautiful, actionable insights.</p>
+                        <span class="tag" data-i18n="work2_tag">SaaS</span>
+                        <h3 data-i18n="work2_title">Nova Analytics</h3>
+                        <p data-i18n="work2_desc">Transforming complex data into beautiful, actionable insights.</p>
                     </div>
                 </div>
                 <div class="work-card glass">
@@ -112,9 +113,9 @@
                         <img src="assets/project3.png" alt="Elysium Realty Website">
                     </div>
                     <div class="work-info">
-                        <span class="tag">Real Estate</span>
-                        <h3>Elysium Realty</h3>
-                        <p>Defining the standard for luxury property discovery.</p>
+                        <span class="tag" data-i18n="work3_tag">Real Estate</span>
+                        <h3 data-i18n="work3_title">Elysium Realty</h3>
+                        <p data-i18n="work3_desc">Defining the standard for luxury property discovery.</p>
                     </div>
                 </div>
             </div>
@@ -124,53 +125,53 @@
     <section id="pricing" class="pricing">
         <div class="container">
             <div class="section-header">
-                <span class="sub-title">Investment</span>
-                <h2>Transparent Pricing</h2>
-                <p>Choose the plan that fits your current growth stage.</p>
+                <span class="sub-title" data-i18n="pricing_subtitle">Investment</span>
+                <h2 data-i18n="pricing_title">Transparent Pricing</h2>
+                <p data-i18n="pricing_desc">Choose the plan that fits your current growth stage.</p>
             </div>
             <div class="pricing-grid">
                 <div class="pricing-card glass">
                     <div class="plan-header">
-                        <h3>Starter</h3>
-                        <div class="price">$1,499<span>/project</span></div>
+                        <h3 data-i18n="plan1_title">Starter</h3>
+                        <div class="price"><span data-i18n="currency">$</span>1,499<span data-i18n="plan_period">/project</span></div>
                     </div>
                     <ul class="plan-features">
-                        <li>5 Page Website</li>
-                        <li>Responsive Design</li>
-                        <li>Basic SEO Optimization</li>
-                        <li>Contact Form Integration</li>
-                        <li>1 Month Support</li>
+                        <li data-i18n="plan1_f1">5 Page Website</li>
+                        <li data-i18n="plan1_f2">Responsive Design</li>
+                        <li data-i18n="plan1_f3">Basic SEO Optimization</li>
+                        <li data-i18n="plan1_f4">Contact Form Integration</li>
+                        <li data-i18n="plan1_f5">1 Month Support</li>
                     </ul>
-                    <button class="btn-secondary">Choose Starter</button>
+                    <button class="btn-secondary" data-i18n="plan1_btn">Choose Starter</button>
                 </div>
                 <div class="pricing-card glass featured">
-                    <div class="popular-badge">Most Popular</div>
+                    <div class="popular-badge" data-i18n="plan_popular">Most Popular</div>
                     <div class="plan-header">
-                        <h3>Growth</h3>
-                        <div class="price">$3,999<span>/project</span></div>
+                        <h3 data-i18n="plan2_title">Growth</h3>
+                        <div class="price"><span data-i18n="currency">$</span>3,999<span data-i18n="plan_period">/project</span></div>
                     </div>
                     <ul class="plan-features">
-                        <li>Custom E-Commerce</li>
-                        <li>Full Brand Identity</li>
-                        <li>Advanced SEO Strategy</li>
-                        <li>CMS Integration</li>
-                        <li>3 Months Support</li>
+                        <li data-i18n="plan2_f1">Custom E-Commerce</li>
+                        <li data-i18n="plan2_f2">Full Brand Identity</li>
+                        <li data-i18n="plan2_f3">Advanced SEO Strategy</li>
+                        <li data-i18n="plan2_f4">CMS Integration</li>
+                        <li data-i18n="plan2_f5">3 Months Support</li>
                     </ul>
-                    <button class="btn-primary">Choose Growth</button>
+                    <button class="btn-primary" data-i18n="plan2_btn">Choose Growth</button>
                 </div>
                 <div class="pricing-card glass">
                     <div class="plan-header">
-                        <h3>Scale</h3>
-                        <div class="price">Custom<span>/contact</span></div>
+                        <h3 data-i18n="plan3_title">Scale</h3>
+                        <div class="price"><span data-i18n="plan3_price">Custom</span><span data-i18n="plan_contact">/contact</span></div>
                     </div>
                     <ul class="plan-features">
-                        <li>Enterprise Solutions</li>
-                        <li>Dedicated Team</li>
-                        <li>Marketing Automation</li>
-                        <li>Security & Compliance</li>
-                        <li>Lifetime Support</li>
+                        <li data-i18n="plan3_f1">Enterprise Solutions</li>
+                        <li data-i18n="plan3_f2">Dedicated Team</li>
+                        <li data-i18n="plan3_f3">Marketing Automation</li>
+                        <li data-i18n="plan3_f4">Security & Compliance</li>
+                        <li data-i18n="plan3_f5">Lifetime Support</li>
                     </ul>
-                    <button class="btn-secondary">Contact Us</button>
+                    <button class="btn-secondary" data-i18n="plan3_btn">Contact Us</button>
                 </div>
             </div>
         </div>
@@ -179,22 +180,22 @@
     <section id="contact" class="contact">
         <div class="container">
             <div class="section-header">
-                <span class="sub-title">Get In Touch</span>
-                <h2>Let's Build Something <span>Great</span></h2>
-                <p>Ready to start your next project? We're here to help you grow.</p>
+                <span class="sub-title" data-i18n="contact_subtitle">Get In Touch</span>
+                <h2 data-i18n="contact_title">Let's Build Something <span>Great</span></h2>
+                <p data-i18n="contact_desc">Ready to start your next project? We're here to help you grow.</p>
             </div>
             <div class="contact-grid glass">
                 <form class="contact-form">
                     <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
+                        <input type="text" placeholder="Your Name" required data-i18n-placeholder="contact_name">
                     </div>
                     <div class="form-group">
-                        <input type="email" placeholder="Your Email" required>
+                        <input type="email" placeholder="Your Email" required data-i18n-placeholder="contact_email">
                     </div>
                     <div class="form-group">
-                        <textarea placeholder="Tell us about your project" rows="5" required></textarea>
+                        <textarea placeholder="Tell us about your project" rows="5" required data-i18n-placeholder="contact_msg"></textarea>
                     </div>
-                    <button type="submit" class="btn-primary">Send Message</button>
+                    <button type="submit" class="btn-primary" data-i18n="contact_btn">Send Message</button>
                 </form>
             </div>
         </div>
@@ -205,40 +206,40 @@
             <div class="footer-grid">
                 <div class="footer-about">
                     <div class="logo">Lumina<span>.</span></div>
-                    <p>Elevating brands through high-end digital design and strategic innovation.</p>
+                    <p data-i18n="footer_about">Elevating brands through high-end digital design and strategic innovation.</p>
                     <div class="social-links">
                         <a href="#">Tw</a> <a href="#">In</a> <a href="#">Be</a>
                     </div>
                 </div>
                 <div class="footer-links">
-                    <h4>Company</h4>
+                    <h4 data-i18n="footer_col1_title">Company</h4>
                     <ul>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Services</a></li>
-                        <li><a href="#">Work</a></li>
-                        <li><a href="#">Blog</a></li>
+                        <li><a href="#" data-i18n="footer_col1_l1">About Us</a></li>
+                        <li><a href="#" data-i18n="footer_col1_l2">Services</a></li>
+                        <li><a href="#" data-i18n="footer_col1_l3">Work</a></li>
+                        <li><a href="#" data-i18n="footer_col1_l4">Blog</a></li>
                     </ul>
                 </div>
                 <div class="footer-links">
-                    <h4>Resources</h4>
+                    <h4 data-i18n="footer_col2_title">Resources</h4>
                     <ul>
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="#">Help Center</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#" data-i18n="footer_col2_l1">Documentation</a></li>
+                        <li><a href="#" data-i18n="footer_col2_l2">Help Center</a></li>
+                        <li><a href="#" data-i18n="footer_col2_l3">Privacy Policy</a></li>
+                        <li><a href="#" data-i18n="footer_col2_l4">Terms of Service</a></li>
                     </ul>
                 </div>
                 <div class="footer-newsletter">
-                    <h4>Stay Updated</h4>
-                    <p>Get the latest insights delivered to your inbox.</p>
+                    <h4 data-i18n="footer_col3_title">Stay Updated</h4>
+                    <p data-i18n="footer_col3_desc">Get the latest insights delivered to your inbox.</p>
                     <div class="newsletter-form">
-                        <input type="email" placeholder="Email Address">
-                        <button class="btn-primary">Join</button>
+                        <input type="email" placeholder="Email Address" data-i18n-placeholder="footer_newsletter_placeholder">
+                        <button class="btn-primary" data-i18n="footer_newsletter_btn">Join</button>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 Lumina Agency. All rights reserved.</p>
+                <p>&copy; 2024 Lumina Agency. <span data-i18n="footer_copy">All rights reserved.</span></p>
             </div>
         </div>
     </footer>

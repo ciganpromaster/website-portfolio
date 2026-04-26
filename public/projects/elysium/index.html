@@ -15,10 +15,11 @@
         <div class="container glass" style="padding: 1rem 2rem; border-radius: 50px; background: rgba(13, 26, 21, 0.8); backdrop-filter: blur(10px); width: 100%;">
             <div class="logo">ELYSIUM</div>
             <ul class="links">
-                <li><a href="#properties">Properties</a></li>
-                <li><a href="#concierge">Concierge</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#inquiry" class="btn" style="text-decoration: none;">Inquire</a></li>
+                <li><a href="#properties" data-i18n="nav_properties">Properties</a></li>
+                <li><a href="#concierge" data-i18n="nav_concierge">Concierge</a></li>
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#inquiry" class="btn" style="text-decoration: none;" data-i18n="nav_inquiry">Inquire</a></li>
+                <li><button id="lang-switch" class="lang-btn">SK</button></li>
             </ul>
         </div>
     </nav>
@@ -28,11 +29,11 @@
         <div class="overlay"></div>
         <div class="container">
             <div class="hero-content">
-                <h1>Beyond <br><span>Ordinary.</span></h1>
-                <p>Exclusively representing the most prestigious properties in the world's most desired locations.</p>
+                <h1 data-i18n="hero_title">Beyond <br><span>Ordinary.</span></h1>
+                <p data-i18n="hero_desc">Exclusively representing the most prestigious properties in the world's most desired locations.</p>
                 <div class="search-bar">
-                    <input type="text" placeholder="Search by location or property style...">
-                    <a href="#properties" class="btn" style="text-decoration: none; display: flex; align-items: center; justify-content: center;">Search</a>
+                    <input type="text" placeholder="Search by location or property style..." data-i18n-placeholder="hero_search_placeholder">
+                    <a href="#properties" class="btn" style="text-decoration: none; display: flex; align-items: center; justify-content: center;" data-i18n="hero_search_btn">Search</a>
                 </div>
             </div>
         </div>
@@ -41,8 +42,8 @@
     <section id="properties" class="properties">
         <div class="container">
             <div class="header">
-                <h2>The Collection</h2>
-                <p>Handpicked estates that redefine the standard of luxury living.</p>
+                <h2 data-i18n="prop_title">The Collection</h2>
+                <p data-i18n="prop_desc">Handpicked estates that redefine the standard of luxury living.</p>
             </div>
             <div class="property-grid">
                 <div class="prop-card">
@@ -50,8 +51,8 @@
                         <img src="assets/project1.png" alt="Villa Azure" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
                     <div class="prop-info">
-                        <h3>Villa Azure</h3>
-                        <p>Monaco • $12,500,000</p>
+                        <h3 data-i18n="prop1_name">Villa Azure</h3>
+                        <p data-i18n="prop1_loc">Monaco • $12,500,000</p>
                     </div>
                 </div>
                 <div class="prop-card">
@@ -59,8 +60,8 @@
                         <img src="assets/project2.png" alt="The Onyx Penthouse" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
                     <div class="prop-info">
-                        <h3>The Onyx Penthouse</h3>
-                        <p>New York • $8,900,000</p>
+                        <h3 data-i18n="prop2_name">The Onyx Penthouse</h3>
+                        <p data-i18n="prop2_loc">New York • $8,900,000</p>
                     </div>
                 </div>
                 <div class="prop-card">
@@ -68,8 +69,8 @@
                         <img src="assets/project3.png" alt="Serenity Estate" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
                     <div class="prop-info">
-                        <h3>Serenity Estate</h3>
-                        <p>Malibu • $24,000,000</p>
+                        <h3 data-i18n="prop3_name">Serenity Estate</h3>
+                        <p data-i18n="prop3_loc">Malibu • $24,000,000</p>
                     </div>
                 </div>
             </div>
@@ -79,8 +80,8 @@
     <section id="concierge" class="concierge">
         <div class="container">
             <div class="header">
-                <h2>Concierge</h2>
-                <p>Bespoke lifestyle management for our distinguished clients.</p>
+                <h2 data-i18n="con_title">Concierge</h2>
+                <p data-i18n="con_desc">Bespoke lifestyle management for our distinguished clients.</p>
             </div>
             <div class="property-grid">
                 <div class="prop-card">
@@ -88,8 +89,8 @@
                         <img src="assets/concierge1.png" alt="Private Jet Charter" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
                     <div class="prop-info">
-                        <h3>Private Jet Charter</h3>
-                        <p>Global mobility at your fingertips.</p>
+                        <h3 data-i18n="con1_title">Private Jet Charter</h3>
+                        <p data-i18n="con1_desc">Global mobility at your fingertips.</p>
                     </div>
                 </div>
                 <div class="prop-card">
@@ -97,8 +98,8 @@
                         <img src="assets/concierge2.png" alt="Yacht Management" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
                     <div class="prop-info">
-                        <h3>Yacht Management</h3>
-                        <p>Navigating the seas with elegance.</p>
+                        <h3 data-i18n="con2_title">Yacht Management</h3>
+                        <p data-i18n="con2_desc">Navigating the seas with elegance.</p>
                     </div>
                 </div>
                 <div class="prop-card">
@@ -106,8 +107,8 @@
                         <img src="assets/concierge3.png" alt="Curated Events" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
                     <div class="prop-info">
-                        <h3>Curated Events</h3>
-                        <p>Extraordinary experiences designed for you.</p>
+                        <h3 data-i18n="con3_title">Curated Events</h3>
+                        <p data-i18n="con3_desc">Extraordinary experiences designed for you.</p>
                     </div>
                 </div>
             </div>
@@ -117,11 +118,11 @@
     <section id="about" class="about">
         <div class="container">
             <div class="header">
-                <h2>Our Legacy</h2>
-                <p>Since 1998, we have been the silent architects of the world's most prestigious real estate transactions.</p>
+                <h2 data-i18n="about_title">Our Legacy</h2>
+                <p data-i18n="about_desc">Since 1998, we have been the silent architects of the world's most prestigious real estate transactions.</p>
             </div>
             <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-                <p style="font-size: 1.2rem; color: var(--text-muted);">Elysium Realty was founded on the principle that real estate is not just about property—it's about an extraordinary way of life. Our global team of experts provides unparalleled access to off-market estates and private islands.</p>
+                <p style="font-size: 1.2rem; color: var(--text-muted);" data-i18n="about_text">Elysium Realty was founded on the principle that real estate is not just about property—it's about an extraordinary way of life. Our global team of experts provides unparalleled access to off-market estates and private islands.</p>
             </div>
         </div>
     </section>
@@ -129,30 +130,30 @@
     <section id="pricing" class="pricing">
         <div class="container">
             <div class="header">
-                <h2>Service Packages</h2>
-                <p>Bespoke solutions for the discerning property owner.</p>
+                <h2 data-i18n="prc_title">Service Packages</h2>
+                <p data-i18n="prc_desc">Bespoke solutions for the discerning property owner.</p>
             </div>
             <div class="pricing-grid">
                 <div class="price-card">
-                    <h3>Elite Listing</h3>
-                    <div class="price">2.5%<span>commission</span></div>
+                    <h3 data-i18n="plan1_title">Elite Listing</h3>
+                    <div class="price">2.5%<span data-i18n="commission">commission</span></div>
                     <ul>
-                        <li>Professional Cinematography</li>
-                        <li>Global Network Placement</li>
-                        <li>Private Showings Only</li>
+                        <li data-i18n="plan1_f1">Professional Cinematography</li>
+                        <li data-i18n="plan1_f2">Global Network Placement</li>
+                        <li data-i18n="plan1_f3">Private Showings Only</li>
                     </ul>
-                    <button class="btn-outline">Inquire</button>
+                    <button class="btn-outline" data-i18n="plan1_btn">Inquire</button>
                 </div>
                 <div class="price-card featured">
-                    <h3>Imperial Management</h3>
-                    <div class="price">$2,500<span>/mo</span></div>
+                    <h3 data-i18n="plan2_title">Imperial Management</h3>
+                    <div class="price"><span data-i18n="currency">$</span>2,500<span data-i18n="per_mo">/mo</span></div>
                     <ul>
-                        <li>24/7 Dedicated Concierge</li>
-                        <li>Lush Landscape Curation</li>
-                        <li>Security & Maintenance</li>
-                        <li>Event Coordination</li>
+                        <li data-i18n="plan2_f1">24/7 Dedicated Concierge</li>
+                        <li data-i18n="plan2_f2">Lush Landscape Curation</li>
+                        <li data-i18n="plan2_f3">Security & Maintenance</li>
+                        <li data-i18n="plan2_f4">Event Coordination</li>
                     </ul>
-                    <button class="btn-gold">Apply Now</button>
+                    <button class="btn-gold" data-i18n="plan2_btn">Apply Now</button>
                 </div>
             </div>
         </div>
@@ -161,20 +162,20 @@
     <section id="inquiry" class="inquiry">
         <div class="container">
             <div class="header">
-                <h2>Inquire</h2>
-                <p>Begin your journey to an extraordinary life.</p>
+                <h2 data-i18n="inq_title">Inquire</h2>
+                <p data-i18n="inq_desc">Begin your journey to an extraordinary life.</p>
             </div>
             <div class="inquiry-form-wrapper">
                 <form class="inquiry-form">
-                    <input type="text" placeholder="Full Name" required>
-                    <input type="email" placeholder="Email Address" required>
-                    <select style="background: transparent; border: 1px solid rgba(255,255,255,0.1); padding: 1.5rem; color: #a0a0a0; font-family: 'Lato', sans-serif;">
-                        <option>Interested in Buying</option>
-                        <option>Interested in Selling</option>
-                        <option>Concierge Services</option>
+                    <input type="text" placeholder="Full Name" required data-i18n-placeholder="inq_name">
+                    <input type="email" placeholder="Email Address" required data-i18n-placeholder="inq_email">
+                    <select id="inq-interest" style="background: transparent; border: 1px solid rgba(255,255,255,0.1); padding: 1.5rem; color: #a0a0a0; font-family: 'Lato', sans-serif;">
+                        <option value="buying" data-i18n="inq_opt1">Interested in Buying</option>
+                        <option value="selling" data-i18n="inq_opt2">Interested in Selling</option>
+                        <option value="concierge" data-i18n="inq_opt3">Concierge Services</option>
                     </select>
-                    <textarea placeholder="Your Message" rows="4" required></textarea>
-                    <button type="submit" class="btn-gold">Submit Request</button>
+                    <textarea placeholder="Your Message" rows="4" required data-i18n-placeholder="inq_msg"></textarea>
+                    <button type="submit" class="btn-gold" data-i18n="inq_btn">Submit Request</button>
                 </form>
             </div>
         </div>
@@ -185,10 +186,10 @@
             <div class="footer-grid">
                 <div class="footer-about">
                     <div class="logo">ELYSIUM</div>
-                    <p>Defining extraordinary living since 1998.</p>
+                    <p data-i18n="footer_desc">Defining extraordinary living since 1998.</p>
                 </div>
                 <div class="footer-contact">
-                    <h4>Contact</h4>
+                    <h4 data-i18n="footer_contact_title">Contact</h4>
                     <p>contact@elysium.com</p>
                     <p>+1 (800) ELYSIUM</p>
                 </div>

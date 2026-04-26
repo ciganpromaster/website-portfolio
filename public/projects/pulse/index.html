@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="seo_title">Pulse Fitness & Wellness | Modern Training & Personalized Results</title>
+    <meta name="description" content="Elevate your fitness journey with Pulse. Next-generation equipment, expert trainers, and a premium atmosphere designed for results." data-i18n-meta="seo_desc">
+    
+    <!-- SEO OpenGraph -->
+    <meta property="og:title" content="Pulse Fitness & Wellness">
+    <meta property="og:description" content="Elevate your fitness journey with Pulse. Next-generation equipment, expert trainers, and a premium atmosphere.">
+    <meta property="og:image" content="assets/hero.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar glass">
+        <div class="container">
+            <div class="logo">PULSE<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#training" data-i18n="nav_training">Training</a></li>
+                <li><a href="#membership" data-i18n="nav_membership">Membership</a></li>
+                <li><a href="#contact" class="btn-neon" data-i18n="nav_join">Join Now</a></li>
+                <li><button id="lang-switch" class="lang-btn">SK</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-image-wrapper">
+            <img src="assets/hero.png" alt="Modern Gym Interior" class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge" data-i18n="hero_badge">Elite Performance</span>
+                <h1 data-i18n="hero_title">Redefine Your <span>Limits.</span></h1>
+                <p data-i18n="hero_desc">Step into the future of fitness. Expert guidance, cutting-edge technology, and a community built on strength.</p>
+                <div class="hero-btns">
+                    <a href="#membership" class="btn-neon" data-i18n="hero_btn_start">Get Started</a>
+                    <a href="#training" class="btn-outline" data-i18n="hero_btn_programs">Our Programs</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 data-i18n="about_title">Beyond the Workout</h2>
+                    <p data-i18n="about_p1">At Pulse, we believe fitness is more than just lifting weights. It's about a holistic approach to health, recovery, and peak performance.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3 class="counter">50+</h3>
+                            <p data-i18n="stat_trainers">Expert Trainers</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter">24/7</h3>
+                            <p data-i18n="stat_access">Access</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter">100%</h3>
+                            <p data-i18n="stat_results">Result Driven</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual glass">
+                    <img src="assets/training.png" alt="Training Equipment">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="training" class="training">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="train_title">Specialized Training</h2>
+                <p data-i18n="train_desc">Tailored programs designed to meet your specific goals.</p>
+            </div>
+            <div class="program-grid">
+                <div class="program-card glass">
+                    <div class="program-icon">💪</div>
+                    <h3 data-i18n="prog1_title">Strength & Power</h3>
+                    <p data-i18n="prog1_desc">Build raw strength and muscle mass with our advanced powerlifting programs.</p>
+                </div>
+                <div class="program-card glass">
+                    <div class="program-icon">🏃</div>
+                    <h3 data-i18n="prog2_title">HIIT & Cardio</h3>
+                    <p data-i18n="prog2_desc">High-intensity sessions designed to torch calories and improve endurance.</p>
+                </div>
+                <div class="program-card glass">
+                    <div class="program-icon">🧘</div>
+                    <h3 data-i18n="prog3_title">Recovery & Yoga</h3>
+                    <p data-i18n="prog3_desc">Balance your intensity with guided recovery and mobility sessions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="membership" class="membership">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="mem_title">Choose Your Plan</h2>
+                <p data-i18n="mem_desc">Investment in your health that pays dividends for life.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="price-card glass">
+                    <h3 data-i18n="plan1_title">Essential</h3>
+                    <div class="price"><span data-i18n="currency">$</span>49<span data-i18n="per_mo">/mo</span></div>
+                    <ul>
+                        <li data-i18n="plan1_f1">24/7 Gym Access</li>
+                        <li data-i18n="plan1_f2">Locker Room & Sauna</li>
+                        <li data-i18n="plan1_f3">1 Guest Pass/mo</li>
+                    </ul>
+                    <button class="btn-outline" data-i18n="plan_btn">Choose Plan</button>
+                </div>
+                <div class="price-card glass featured">
+                    <div class="popular-tag" data-i18n="plan_popular">Most Popular</div>
+                    <h3 data-i18n="plan2_title">Pro Athlete</h3>
+                    <div class="price"><span data-i18n="currency">$</span>99<span data-i18n="per_mo">/mo</span></div>
+                    <ul>
+                        <li data-i18n="plan2_f1">Unlimited Classes</li>
+                        <li data-i18n="plan2_f2">Personal Trainer (2 sessions)</li>
+                        <li data-i18n="plan2_f3">Nutrition Planning</li>
+                        <li data-i18n="plan2_f4">Recovery Zone Access</li>
+                    </ul>
+                    <button class="btn-neon" data-i18n="plan_btn">Choose Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-card glass">
+                <div class="contact-header">
+                    <h2 data-i18n="cont_title">Start Your Transformation</h2>
+                    <p data-i18n="cont_desc">Leave your details and our team will reach out to you.</p>
+                </div>
+                <form id="pulse-form">
+                    <div class="form-grid">
+                        <input type="text" placeholder="Full Name" required data-i18n-placeholder="cont_name">
+                        <input type="email" placeholder="Email Address" required data-i18n-placeholder="cont_email">
+                    </div>
+                    <button type="submit" class="btn-neon" data-i18n="cont_btn">Join Pulse</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">PULSE<span>.</span></div>
+                <p data-i18n="footer_copy">© 2024 Pulse Fitness & Wellness. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">IG</a> <a href="#">FB</a> <a href="#">YT</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

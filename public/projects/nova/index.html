@@ -15,10 +15,11 @@
         <div class="container">
             <div class="logo">NOVA<span>AI</span></div>
             <ul class="nav-links">
-                <li><a href="#features">Features</a></li>
-                <li><a href="#solutions">Solutions</a></li>
-                <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#request" class="btn-primary" style="text-decoration: none;">Get Started</a></li>
+                <li><a href="#features" data-i18n="nav_features">Features</a></li>
+                <li><a href="#solutions" data-i18n="nav_solutions">Solutions</a></li>
+                <li><a href="#pricing" data-i18n="nav_pricing">Pricing</a></li>
+                <li><a href="#request" class="btn-primary" style="text-decoration: none;" data-i18n="nav_start">Get Started</a></li>
+                <li><button id="lang-switch" class="lang-btn">SK</button></li>
             </ul>
         </div>
     </nav>
@@ -26,12 +27,12 @@
     <header class="hero">
         <div class="container">
             <div class="hero-content">
-                <span class="badge">v2.0 Now Live</span>
-                <h1>Predict the <span>Unseen.</span></h1>
-                <p>Unlock deep insights with our next-generation analytics engine. Real-time, AI-driven, and built for scale.</p>
+                <span class="badge" data-i18n="hero_badge">v2.0 Now Live</span>
+                <h1 data-i18n="hero_title">Predict the <span>Unseen.</span></h1>
+                <p data-i18n="hero_desc">Unlock deep insights with our next-generation analytics engine. Real-time, AI-driven, and built for scale.</p>
                 <div class="hero-btns">
-                    <a href="#request" class="btn-primary" style="text-decoration: none;">Start Free Trial</a>
-                    <a href="#features" class="btn-outline" style="text-decoration: none;">Watch Demo</a>
+                    <a href="#request" class="btn-primary" style="text-decoration: none;" data-i18n="hero_btn_trial">Start Free Trial</a>
+                    <a href="#features" class="btn-outline" style="text-decoration: none;" data-i18n="hero_btn_demo">Watch Demo</a>
                 </div>
             </div>
             <div class="hero-preview">
@@ -46,24 +47,24 @@
     <section id="features" class="features">
         <div class="container">
             <div class="section-header">
-                <h2>Powerful Capabilities</h2>
-                <p>Everything you need to master your data landscape.</p>
+                <h2 data-i18n="feat_title">Powerful Capabilities</h2>
+                <p data-i18n="feat_desc">Everything you need to master your data landscape.</p>
             </div>
             <div class="feature-grid">
                 <div class="feature-card glass">
                     <div class="icon">⚡</div>
-                    <h3>Real-time Sync</h3>
-                    <p>Process millions of data points per second with zero latency.</p>
+                    <h3 data-i18n="feat1_title">Real-time Sync</h3>
+                    <p data-i18n="feat1_desc">Process millions of data points per second with zero latency.</p>
                 </div>
                 <div class="feature-card glass">
                     <div class="icon">🧠</div>
-                    <h3>AI Insights</h3>
-                    <p>Predictive modeling that gets smarter with every interaction.</p>
+                    <h3 data-i18n="feat2_title">AI Insights</h3>
+                    <p data-i18n="feat2_desc">Predictive modeling that gets smarter with every interaction.</p>
                 </div>
                 <div class="feature-card glass">
                     <div class="icon">🔒</div>
-                    <h3>Enterprise Security</h3>
-                    <p>Military-grade encryption for your most sensitive information.</p>
+                    <h3 data-i18n="feat3_title">Enterprise Security</h3>
+                    <p data-i18n="feat3_desc">Military-grade encryption for your most sensitive information.</p>
                 </div>
             </div>
         </div>
@@ -72,21 +73,21 @@
     <section id="solutions" class="solutions">
         <div class="container">
             <div class="section-header">
-                <h2>Tailored Solutions</h2>
-                <p>Industry-specific intelligence platforms built for your unique challenges.</p>
+                <h2 data-i18n="sol_title">Tailored Solutions</h2>
+                <p data-i18n="sol_desc">Industry-specific intelligence platforms built for your unique challenges.</p>
             </div>
             <div class="feature-grid">
                 <div class="feature-card glass">
-                    <h3>FinTech</h3>
-                    <p>Fraud detection and algorithmic trading insights.</p>
+                    <h3 data-i18n="sol1_title">FinTech</h3>
+                    <p data-i18n="sol1_desc">Fraud detection and algorithmic trading insights.</p>
                 </div>
                 <div class="feature-card glass">
-                    <h3>E-Commerce</h3>
-                    <p>Customer churn prediction and inventory optimization.</p>
+                    <h3 data-i18n="sol2_title">E-Commerce</h3>
+                    <p data-i18n="sol2_desc">Customer churn prediction and inventory optimization.</p>
                 </div>
                 <div class="feature-card glass">
-                    <h3>HealthCare</h3>
-                    <p>Patient data analysis and resource allocation modeling.</p>
+                    <h3 data-i18n="sol3_title">HealthCare</h3>
+                    <p data-i18n="sol3_desc">Patient data analysis and resource allocation modeling.</p>
                 </div>
             </div>
         </div>
@@ -95,31 +96,31 @@
     <section id="pricing" class="pricing">
         <div class="container">
             <div class="section-header">
-                <h2>Flexible Plans</h2>
-                <p>Scale your intelligence as your company grows.</p>
+                <h2 data-i18n="prc_title">Flexible Plans</h2>
+                <p data-i18n="prc_desc">Scale your intelligence as your company grows.</p>
             </div>
             <div class="pricing-grid">
                 <div class="price-card glass">
-                    <h3>Pro</h3>
-                    <div class="price">$49<span>/mo</span></div>
+                    <h3 data-i18n="plan1_title">Pro</h3>
+                    <div class="price"><span data-i18n="currency">$</span>49<span data-i18n="per_mo">/mo</span></div>
                     <ul>
-                        <li>10 Projects</li>
-                        <li>Advanced Analytics</li>
-                        <li>24/7 Support</li>
+                        <li data-i18n="plan1_f1">10 Projects</li>
+                        <li data-i18n="plan1_f2">Advanced Analytics</li>
+                        <li data-i18n="plan1_f3">24/7 Support</li>
                     </ul>
-                    <button class="btn-outline">Select Pro</button>
+                    <button class="btn-outline" data-i18n="plan1_btn">Select Pro</button>
                 </div>
                 <div class="price-card glass featured">
-                    <div class="tag">Most Popular</div>
-                    <h3>Enterprise</h3>
-                    <div class="price">$199<span>/mo</span></div>
+                    <div class="tag" data-i18n="plan_popular">Most Popular</div>
+                    <h3 data-i18n="plan2_title">Enterprise</h3>
+                    <div class="price"><span data-i18n="currency">$</span>199<span data-i18n="per_mo">/mo</span></div>
                     <ul>
-                        <li>Unlimited Projects</li>
-                        <li>Custom AI Models</li>
-                        <li>Dedicated Account Manager</li>
-                        <li>On-premise Deployment</li>
+                        <li data-i18n="plan2_f1">Unlimited Projects</li>
+                        <li data-i18n="plan2_f2">Custom AI Models</li>
+                        <li data-i18n="plan2_f3">Dedicated Account Manager</li>
+                        <li data-i18n="plan2_f4">On-premise Deployment</li>
                     </ul>
-                    <button class="btn-primary">Select Enterprise</button>
+                    <button class="btn-primary" data-i18n="plan2_btn">Select Enterprise</button>
                 </div>
             </div>
         </div>
@@ -128,13 +129,13 @@
     <section id="request" class="request">
         <div class="container">
             <div class="section-header">
-                <h2>Request Access</h2>
-                <p>Join the next generation of data-driven leaders.</p>
+                <h2 data-i18n="req_title">Request Access</h2>
+                <p data-i18n="req_desc">Join the next generation of data-driven leaders.</p>
             </div>
             <div class="request-form-wrapper glass">
                 <form class="request-form">
-                    <input type="email" placeholder="Work Email" required>
-                    <button type="submit" class="btn-primary">Request Invitation</button>
+                    <input type="email" placeholder="Work Email" required data-i18n-placeholder="req_email">
+                    <button type="submit" class="btn-primary" data-i18n="req_btn">Request Invitation</button>
                 </form>
             </div>
         </div>
@@ -144,7 +145,7 @@
         <div class="container">
             <div class="footer-content">
                 <div class="logo">NOVA<span>AI</span></div>
-                <p>&copy; 2024 Nova Analytics Inc. All rights reserved.</p>
+                <p>&copy; 2024 Nova Analytics Inc. <span data-i18n="footer_copy">All rights reserved.</span></p>
                 <div class="socials">
                     <a href="#">Tw</a> <a href="#">Li</a> <a href="#">Gi</a>
                 </div>
